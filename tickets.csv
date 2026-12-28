@@ -1,0 +1,232 @@
+text,category
+I forgot my password and can't log in,password
+My account is locked after too many attempts,password
+The reset link in the email has expired,password
+Can you reset my login for the student portal,password
+It says my username or password is incorrect,password
+I got a new phone and my authenticator codes no longer work,password
+My password expired over the weekend,password
+I never received the verification code by text,password
+New starter needs a login created for Monday,password
+I can't sign in to my email account,password
+The system says my account has been disabled,password
+How do I change my password,password
+I am locked out of my computer account,password
+My PIN is not accepted when I sign in,password
+Two factor authentication keeps rejecting my code,password
+The password reset page won't accept my new password,password
+I need my account unlocked before my lesson,password
+My login works at home but is refused on campus PCs,password
+I think someone else knows my password and I want to change it,password
+Student has forgotten their username,password
+It keeps asking me to sign in again and again,password
+My security questions are wrong so I can't recover my account,password
+I returned from leave and my credentials no longer work,password
+Access denied when I log in to the staff portal,password
+My temporary password does not work,password
+Please unlock the account for a student in my class,password
+I need to set up multi factor authentication,password
+I typed my password wrong and now it is blocked,password
+My old surname is still on my login,password
+The sign in page says my account does not exist,password
+The wifi keeps dropping in the library,network
+I can't connect to the internet,network
+No internet access in room 204,network
+The VPN won't connect from home,network
+Web pages are loading very slowly today,network
+My laptop can't see the campus wifi,network
+The shared drive says network path not found,network
+Whole office has lost connection,network
+The ethernet port by my desk is dead,network
+Wifi is connected but there is no internet,network
+Video calls keep freezing and cutting out,network
+I get a DNS error on every website,network
+The signal is very weak in the back classroom,network
+My phone won't join the guest wifi,network
+VPN disconnects every ten minutes,network
+Can't reach the file server this morning,network
+Downloads are really slow on the wired connection,network
+The connection times out when I open the intranet,network
+Everyone on the second floor is offline,network
+Network cable is plugged in but shows no connection,network
+My laptop says limited connectivity,network
+A website I need for class is blocked by the firewall,network
+The router in the meeting room has a red light,network
+I can't access the shared folder from another building,network
+Internet cuts out whenever I move between rooms,network
+It says there is an IP address conflict,network
+Remote desktop can't reach my work PC,network
+Wifi asks me to accept a certificate then fails,network
+Pages will not load in any browser,network
+The network drive disappeared from my computer,network
+My laptop won't turn on,hardware
+The printer is jammed again,hardware
+My monitor is flickering,hardware
+The keyboard has several keys that don't work,hardware
+The mouse has stopped responding,hardware
+Projector in the classroom shows no picture,hardware
+My laptop battery only lasts twenty minutes,hardware
+The computer is making a loud grinding noise,hardware
+The screen on my laptop is cracked,hardware
+The printer is out of toner,hardware
+My headset microphone isn't picking up sound,hardware
+The PC shuts down because it gets too hot,hardware
+The charger for my laptop is broken,hardware
+USB ports on the front of the PC don't work,hardware
+I spilled water on my keyboard,hardware
+The webcam is not detected,hardware
+Black screen when I press the power button,hardware
+The scanner leaves lines on every page,hardware
+I need a second monitor for my desk,hardware
+The speakers in the lecture room have no sound,hardware
+My docking station won't charge the laptop,hardware
+The fan is really loud on this desktop,hardware
+The printer is printing blank pages,hardware
+The hard drive is clicking,hardware
+The laptop hinge has snapped,hardware
+The smart board does not respond to touch,hardware
+The PC beeps three times and won't start,hardware
+The trackpad jumps around by itself,hardware
+HDMI cable is damaged and needs replacing,hardware
+The monitor has a line down the middle,hardware
+Excel crashes when I open a large file,software
+I need Python installed on the lab computers,software
+Word is not responding and I may lose my work,software
+The software licence has expired,software
+Teams won't open on my computer,software
+Windows update is stuck at 30 percent,software
+I need Photoshop for my design course,software
+The application shows an error message on startup,software
+Outlook is not showing my new emails,software
+The browser keeps crashing when I open a tab,software
+My PowerPoint file is corrupted,software
+Please install Visual Studio Code on my laptop,software
+The program freezes when I click save,software
+The app is running an old version and needs updating,software
+I can't uninstall an old program,software
+Antivirus is blocking an app I need,software
+A pop up says my computer has a virus,software
+The PDF reader will not open attachments,software
+Excel formulas are not calculating,software
+Installation fails with error code 1603,software
+The timetable app shows the wrong week,software
+OneDrive files are not syncing,software
+Blue screen appears after the latest update,software
+I deleted a document by mistake and need it restored,software
+The database program is missing from the start menu,software
+Zoom has no option to share my screen,software
+It says I need admin rights to install this,software
+My calendar is not updating in Outlook,software
+The accounting package closes by itself,software
+The spell checker is using the wrong language,software
+The internet works on my phone but not my laptop,network
+My laptop screen stays black after starting up,hardware
+I cannot remember the answers to my recovery questions,password
+The software installation gets stuck during setup,software
+The printer is making unusual noises,hardware
+My account keeps saying authentication failed,password
+The campus internet is extremely slow this afternoon,network
+I cannot open downloaded PDF documents,software
+My keyboard keeps typing random characters,hardware
+The VPN says connection refused,network
+My account recovery email is no longer active,password
+The application is stuck on its loading screen,software
+My wireless mouse is not connecting to its receiver,hardware
+I need my password reset because I cannot remember it,password
+The internet connection keeps disconnecting during lessons,network
+My antivirus subscription needs renewing,software
+The computer takes several attempts to power on,hardware
+I lost access to the phone used for two step verification,password
+The application crashes whenever I upload a file,software
+The network connection shows unidentified network,network
+My laptop charging port is loose,hardware
+My login details work on my phone but not my laptop,password
+The desktop icons have disappeared after an update,software
+The printer is showing a paper tray error,hardware
+I cannot access the internal staff website,network
+The system will not let me create a new password,password
+The browser is redirecting me to unwanted websites,software
+My webcam image is completely black,hardware
+The connection drops whenever I join a video meeting,network
+I need a new login because I am joining the department,password
+My document formatting changes when I open the file,software
+The computer does not recognise my USB flash drive,hardware
+The guest network keeps asking me to reconnect,network
+The software keeps asking for an administrator password,software
+My account has been temporarily suspended,password
+My laptop battery is not charging past 5 percent,hardware
+I cannot access websites outside the university network,network
+The authentication app is not generating any codes,password
+I cannot open the application after installing an update,software
+My mouse scroll wheel has stopped working,hardware
+The wireless network does not appear in the available connections,network
+My account is showing as inactive,password
+The video editing program is running very slowly,software
+The printer is leaving black marks on documents,hardware
+I cannot connect to the remote server,network
+My password change was successful but I still cannot sign in,password
+The browser says its security certificate is invalid,software
+The laptop fan is vibrating and making strange sounds,hardware
+The office network is unavailable after the power outage,network
+I need access to my old student account,password
+My Microsoft Office applications are asking me to activate,software
+The desktop computer has no display when connected to the monitor,hardware
+The connection is unstable in the computer lab,network
+My account keeps asking me to verify my identity,password
+I cannot open files created in an older version of Excel,software
+The power button on my desktop is stuck,hardware
+My computer keeps switching between wireless networks,network
+I cannot complete the password recovery process,password
+The application keeps asking me to restart my computer,software
+My laptop touchpad is no longer working,hardware
+I cannot connect to the wireless network in my office,network
+My account has been blocked without warning,password
+The computer says an application is missing a required file,software
+My headset microphone is broken,hardware
+The network connection keeps timing out,network
+My login screen keeps rejecting my new credentials,password
+The operating system is not detecting available updates,software
+My monitor keeps turning off unexpectedly,hardware
+The internet stops working after waking my laptop,network
+I cannot change my security PIN,password
+The desktop computer is overheating during normal use,hardware
+The university learning software is displaying a blank screen,software
+My account is showing as inactive,password
+The ethernet connection keeps disconnecting,network
+I cannot find the application after installing it,software
+The classroom projector keeps losing its signal,hardware
+My account keeps getting temporarily suspended,password
+The file server is unavailable to everyone in my department,network
+My PDF documents are opening in the wrong application,software
+My laptop speakers have stopped producing sound,hardware
+I am not receiving the code to verify my identity,password
+The connection is very slow when downloading files,network
+The application displays menus in a different language,software
+The computer makes a beeping sound when starting,hardware
+I cannot access the university VPN using mobile data,network
+I need my student account reactivated,password
+The program says my subscription is no longer valid,software
+My second monitor is not displaying anything,hardware
+The computer keeps restarting without warning,hardware
+I cannot access the settings in the desktop application,software
+The network connection is much weaker than usual,network
+The login screen keeps rejecting my new credentials,password
+The classroom interactive display will not switch on,hardware
+The browser keeps redirecting me to unwanted websites,software
+I cannot connect to the university VPN using mobile data,network
+My OneNote notebooks are missing from the application,software
+My laptop screen brightness keeps changing by itself,hardware
+The computer cannot obtain a network address,network
+My account recovery email is no longer active,password
+The spreadsheet is showing errors instead of calculated results,software
+My laptop casing has become loose near the keyboard,hardware
+The wireless connection is much weaker than usual,network
+The application keeps closing whenever I print a document,software
+My account is temporarily suspended,password
+The external hard drive is not being recognised,hardware
+The desktop computer has stopped recognising its speakers,hardware
+I cannot open the university examination software,software
+The VPN disconnects whenever I connect from home,network
+My laptop battery is not charging past 5 percent,hardware
+I cannot access my account after changing my password,password
+The software is displaying menus in a different language,software
