@@ -25,8 +25,7 @@ On Linux or macOS, use `python3 -m venv .venv` and `.venv/bin/python` instead.
 
 ## Limitations
 
-The training tickets are made-up examples, written with AI help, not real
-support data. The dataset is small, so accuracy on real tickets may differ.
+The training tickets are made-up examples, not real support data. The dataset is small, so accuracy on real tickets may differ.
 
 ## Roadmap
 
