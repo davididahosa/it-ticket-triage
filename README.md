@@ -23,6 +23,15 @@ On Linux or macOS, use `python3 -m venv .venv` and `.venv/bin/python` instead.
 - **Priority:** simple phrase rules, so each decision can be explained.
 - **Accuracy:** measured with 5-fold cross-validation.
 
+## Results
+
+| Version | Tickets | Accuracy on unseen tickets |
+|---|---|---|
+| First dataset | 120 | 68% |
+| Expanded dataset | 230 | 85% |
+
+Built with minimal AI assistance. I expanded the dataset and evaluated the results.
+
 ## Limitations
 
 The training tickets are made-up examples, not real support data. The dataset is small, so accuracy on real tickets may differ.
